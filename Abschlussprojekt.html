@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schülerpraktikum bei Accenture</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background: #5783c5; color: #222; }
+
+    header {
+      background: linear-gradient(135deg, #6200d3, #1f0075);
+      color: white;
+      padding: 1.5rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+
+    .search { margin-left: auto; }
+    .search input {
+      padding: 0.5rem 0.8rem;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+    }
+
+    section { padding: 4rem 10%; }
+    h2 { color: #5800a1; margin-bottom: 1rem; }
+    h3 { margin: 1rem 0; }
+    p { margin-bottom: 1rem; line-height: 1.6; }
+
+    .hero {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    iframe { border-radius: 12px; margin-top: 1rem; }
+
+    .roadmap { list-style: none; margin-top: 1rem; }
+    .roadmap li {
+      padding: 0.8rem 1rem;
+      margin-bottom: 0.5rem;
+      background: #fff;
+      border-left: 6px solid #6600a1;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .cards { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+
+    .card {
+      flex: 1 1 calc(16.66% - 1.5rem);
+      max-width: calc(16.66% - 1.5rem);
+      min-width: 200px;
+      background: white;
+      padding: 1rem;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; border-radius: 10px; margin-bottom: 0.5rem; }
+
+    .testimonial {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      background: #7503aa;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover { background: #460075; }
+
+    .contact-box {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 900px) {
+      .card { flex: 1 1 calc(33.33% - 1.5rem); max-width: calc(33.33% - 1.5rem); }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 3rem 5%; }
+      .card { flex: 1 1 100%; max-width: 100%; }
+      nav { flex-direction: column; align-items: flex-start; }
+      .search { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h6>Schülerpraktikum bei Accenture
+    <style>
+        h6 { font-size: 4rem; color:#f0eeee ;}
+    </style>
+    </h6>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#softskills">Softskills</a>
+    <a href="#coding">Coding-Skills</a>
+    <a href="#bewerbung">Bewerbung</a>
+    <a href="#kontakt">Kontaktdaten</a>
+    <div class="search">
+      <input type="text" placeholder="Website durchsuchen...">
+    </div>
+  </nav>
+</header>
+
+<section id="home">
+  <div class="hero">
+    <h1>Willkommen zum Schülerpraktikum</h1>
+    <style>
+      h1 { color: #8d0092; font-size: 3.5rem; }
+    </style>
+    <p>Während unseres Schülerpraktikums bei Accenture haben wir spannende Einblicke in die Welt der IT, Beratung und Softwareentwicklung erhalten. Auf dieser Website zeigen wir, was wir gelernt und erlebt haben.</p>
+
+    <iframe width="100%" height="400" src="https://www.youtube.com/embed/-FLZ0xPVOGg?si=A_X6HCSgMbLTGZjK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <a href="https://youtu.be/-FLZ0xPVOGg?si=Q-wHqm6N6KpmAsi4" class="button" target="_blank">Schülerpraktikum Accenture</a>
+
+    <h3>Roadmap unseres Praktikums</h3>
+    <ul class="roadmap">
+      <li>Einführung in Accenture & Unternehmensstruktur</li>
+      <li>Workshop zu Softskills </li>
+      <li>Bewerbungstraining & Feedback</li>
+      <li>Digitale Lernwerkstatt und Agile</li>
+      <li>Case Study - Abschlussprojekt Woche 1</li>
+      <li>Grundlagen von HTML, CSS und JavaScript</li>
+      <li>Eigene Website programmieren</li>
+      <li>Abschlussprojekt Woche 2 - Diese Website</li>
+    </ul>
+  </div>
+</section>
+
+<section id="softskills">
+  <h2>Softskills</h2>
+  <div class="cards">
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.HAIxml7sCof24660xGh6hgHaFB?w=276&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>Teamarbeit</h3><p>Gemeinsam Lösungen entwickeln und Projekte erfolgreich umsetzen.</p></div>
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.7mNEUjRQWYd3vEfV2tVTfwHaE8?w=262&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>Kommunikation</h3><p>Ideen präsentieren und Feedback konstruktiv nutzen.</p></div>
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.qlMhF4G9y3riQ927d8JnrwHaDH?w=306&h=147&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>Cultural Awareness</h3><p>Verständnis für verschiedene Kulturen und Arbeitsweisen.</p></div>
+    <div class="card"><img src="data:image/webp;base64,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"><h3>Projektmanagement</h3><p>Projekte strukturieren, planen und umsetzen.</p></div>
+  </div>
+
+  <h7>Case Study Ergebnisse</h7>
+  <h8>In Gruppen haben wir eine digitale Lösung für ein Unternehmen entwickelt und unsere Ergebnisse professionell präsentiert.</h8>
+  <style>
+    h7 {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-top: 1rem;
+      display: block;
+      color :#ffffff;
+    }
+    h8 {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      display: block;
+      color :#ffffff;
+    } </style>
+</section>
+
+<section id="coding">
+  <h2>Coding-Skills</h2>
+  <div class="cards">
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.jObaSN3cLBxsl2AKGpY14gHaD4?w=315&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>HTML</h3><p>Strukturierung von Webseiten mit Überschriften, Texten und Bildern.</p></div>
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.tAvAD5lCtDJSjywplxd37QHaEo?w=255&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>CSS</h3><p>Gestaltung von Layouts, Farben und Designs.</p></div>
+    <div class="card"><img src="https://th.bing.com/th/id/OIP.6R5fHRVOv_KmO_LffJFa6gHaD2?w=285&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"><h3>JavaScript</h3><p>Interaktive Funktionen wie Buttons und dynamische Inhalte.</p></div>
+  </div>
+
+  <h7>Übungen & Ergebnisse</h7>
+  <h8>Wir haben eigene Webseiten erstellt, Layouts mit Flexbox gebaut und interaktive Elemente programmiert.</h8>
+</section>
+
+<section id="bewerbung">
+  <h2>Bewerbung</h2>
+  <h8>Der Bewerbungsprozess für das Schülerpraktikum ist klar strukturiert: Bewerbung einreichen, Rückmeldung erhalten.</h8>
+
+  <h3>Erfahrungsberichte</h3>
+  <div class="testimonial">„Ich habe gelernt, wie wichtig Teamarbeit in der IT ist.“ – Bulcsú</div>
+  <div class="testimonial">„Besonders spannend fand ich das Programmieren unserer eigenen Website.“ – Maxi</div>
+  <div class="testimonial">„Das Bewerbungstraining hat mir viel Sicherheit gegeben.“ – Jonathan</div>
+
+  <a class="button" href="mailto:Niklas.Kolay@accenture.com?subject=Bewerbung%20virtuelles%20Schülerpraktikum">Jetzt per E-Mail bewerben</a>
+</section>
+
+<section id="kontakt">
+  <h2>Kontaktdaten</h2>
+  <div class="contact-box">
+    <p><strong>Accenture Office Kronberg</strong></p>
+    <p>Campus Kronberg 1<br>61476 Kronberg im Taunus</p>
+    <p>Telefon: +49 69 90014 0</p>
+
+    <iframe width="100%" height="300" src="https://www.google.com/maps?q=Accenture%20Kronberg&output=embed"></iframe>
+
+    <p style="margin-top:1rem;">
+      <a href="https://www.accenture.com/de-de/about/location-index" target="_blank">Weitere Accenture Standorte ansehen</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Schülerpraktikum – Accenture Projekt
+</footer>
+
+<script>
+const searchInput = document.querySelector('.search input');
+
+
+searchInput.addEventListener('keyup', function(event) {
+if (event.key === 'Enter') {
+const query = searchInput.value.toLowerCase();
+const sections = document.querySelectorAll('section');
+let found = false;
+
+
+sections.forEach(section => {
+section.style.outline = 'none';
+if (section.innerText.toLowerCase().includes(query) && !found) {
+section.scrollIntoView({ behavior: 'smooth' });
+section.style.outline = '4px solid #a10000';
+found = true;
+}
+});
+
+
+if (!found) {
+alert('Kein passender Inhalt gefunden.');
+}
+}
+});
+</script>
+
+</body>
+</html>
+
